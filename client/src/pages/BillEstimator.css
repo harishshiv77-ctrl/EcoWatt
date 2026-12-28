@@ -1,0 +1,549 @@
+
+/* =========================================
+   ECOWATT - BILL ESTIMATOR
+========================================= */
+
+.bill-page {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px;
+  color: #1f2937;
+  font-family: "Inter", sans-serif;
+  box-sizing: border-box;
+}
+
+.bill-page * {
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+.bill-header {
+  margin-bottom: 30px;
+}
+
+.bill-eyebrow {
+  display: inline-block;
+  color: #15803d;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.bill-header h1 {
+  margin: 0 0 10px;
+  color: #14532d;
+  font-family: "Poppins", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.bill-header p {
+  max-width: 700px;
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ERROR */
+
+.bill-error {
+  padding: 14px 18px;
+  margin-bottom: 22px;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 14px;
+}
+
+/* SUMMARY */
+
+.bill-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.bill-summary-card {
+  min-width: 0;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e5eee7;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(21, 128, 61, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bill-summary-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 22px rgba(21, 128, 61, 0.09);
+}
+
+.bill-card-icon {
+  width: 42px;
+  height: 42px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #dcfce7;
+  color: #15803d;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.bill-summary-card > span {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.bill-summary-card > strong {
+  color: #14532d;
+  font-family: "Poppins", sans-serif;
+  font-size: 23px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.bill-summary-card > small {
+  margin-top: 7px;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+/* MAIN GRID */
+
+.bill-main-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 22px;
+  margin-bottom: 26px;
+  align-items: stretch;
+}
+
+.bill-calculator-card,
+.bill-tariff-card {
+  min-width: 0;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e5eee7;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(21, 128, 61, 0.05);
+}
+
+.bill-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 15px;
+}
+
+.bill-section-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #dcfce7;
+  font-size: 23px;
+}
+
+.bill-section-heading .bill-eyebrow {
+  margin-bottom: 4px;
+}
+
+.bill-section-heading h2,
+.bill-tariff-card h2,
+.bill-breakdown-heading h2,
+.bill-saving-tip h2 {
+  margin: 0;
+  color: #14532d;
+  font-family: "Poppins", sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.bill-description {
+  margin: 0 0 25px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* FORM */
+
+.bill-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.bill-form-group label {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.bill-input-wrapper {
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid #dbe7de;
+  border-radius: 10px;
+  background: #ffffff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bill-input-wrapper:focus-within {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.1);
+}
+
+.bill-input-wrapper input {
+  width: 100%;
+  min-width: 0;
+  height: 50px;
+  padding: 0 15px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #1f2937;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.bill-input-wrapper input::placeholder {
+  color: #a1a1aa;
+}
+
+.bill-input-wrapper > span {
+  flex-shrink: 0;
+  padding: 0 15px;
+  color: #15803d;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.bill-form-group > small {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.bill-calculate-button {
+  width: 100%;
+  min-height: 49px;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #15803d;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.bill-calculate-button:hover:not(:disabled) {
+  background: #166534;
+  transform: translateY(-2px);
+}
+
+.bill-calculate-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.bill-calculate-button span {
+  font-size: 18px;
+}
+
+/* MANUAL RESULT */
+
+.bill-result {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #bbf7d0;
+  border-radius: 13px;
+  background: #f0fdf4;
+}
+
+.bill-result-label {
+  color: #15803d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.bill-result h3 {
+  margin: 9px 0;
+  color: #14532d;
+  font-family: "Poppins", sans-serif;
+  font-size: 32px;
+}
+
+.bill-result p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* TARIFF */
+
+.bill-tariff-card > .bill-eyebrow {
+  margin-bottom: 8px;
+}
+
+.bill-tariff-card h2 {
+  margin-bottom: 8px;
+}
+
+.bill-tariff-row {
+  min-height: 65px;
+  padding: 13px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid #edf2ee;
+}
+
+.bill-tariff-row:last-of-type {
+  border-bottom: none;
+}
+
+.bill-tariff-row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.bill-tariff-row > div strong {
+  color: #334155;
+  font-size: 13px;
+}
+
+.bill-tariff-row > div small {
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+.bill-tariff-row > strong {
+  color: #15803d;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.bill-tariff-row > strong small {
+  color: #94a3b8;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.bill-tariff-note {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 9px;
+  background: #f0fdf4;
+  color: #64748b;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* BREAKDOWN */
+
+.bill-breakdown-card {
+  padding: 26px;
+  margin-bottom: 24px;
+  background: #ffffff;
+  border: 1px solid #e5eee7;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(21, 128, 61, 0.05);
+}
+
+.bill-breakdown-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.bill-breakdown-heading .bill-eyebrow {
+  margin-bottom: 6px;
+}
+
+.bill-summary-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #dcfce7;
+  font-size: 21px;
+}
+
+.bill-breakdown-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.bill-breakdown-grid > div {
+  min-width: 0;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 12px;
+  background: #f8faf9;
+}
+
+.bill-breakdown-grid span {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.bill-breakdown-grid strong {
+  color: #14532d;
+  font-family: "Poppins", sans-serif;
+  font-size: 19px;
+  overflow-wrap: anywhere;
+}
+
+/* SAVING TIP */
+
+.bill-saving-tip {
+  padding: 24px;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  border: 1px solid #bbf7d0;
+  border-radius: 16px;
+  background: #f0fdf4;
+}
+
+.bill-saving-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: #dcfce7;
+  font-size: 23px;
+}
+
+.bill-saving-tip .bill-eyebrow {
+  margin-bottom: 6px;
+}
+
+.bill-saving-tip h2 {
+  margin-bottom: 8px;
+  font-size: 19px;
+}
+
+.bill-saving-tip p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* DISCLAIMER */
+
+.bill-disclaimer {
+  margin: 0;
+  padding: 0 3px 15px;
+  color: #94a3b8;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .bill-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bill-main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .bill-page {
+    padding: 20px 15px;
+  }
+
+  .bill-header h1 {
+    font-size: 26px;
+  }
+
+  .bill-summary {
+    gap: 12px;
+  }
+
+  .bill-summary-card {
+    padding: 16px;
+  }
+
+  .bill-summary-card > strong {
+    font-size: 19px;
+  }
+
+  .bill-calculator-card,
+  .bill-tariff-card,
+  .bill-breakdown-card {
+    padding: 20px 16px;
+  }
+
+  .bill-section-heading h2,
+  .bill-tariff-card h2,
+  .bill-breakdown-heading h2 {
+    font-size: 18px;
+  }
+
+  .bill-breakdown-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bill-saving-tip {
+    padding: 18px 15px;
+    gap: 12px;
+  }
+
+  .bill-saving-tip h2 {
+    font-size: 17px;
+  }
+
+  .bill-input-wrapper > span {
+    padding: 0 10px;
+    font-size: 10px;
+  }
+}

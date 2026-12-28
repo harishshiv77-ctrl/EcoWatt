@@ -1,0 +1,76 @@
+
+.app-layout {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  background: #f5f9f6;
+  color: #1f2937;
+  font-family: "Inter", sans-serif;
+}
+
+.app-layout .eco-sidebar {
+  width: 250px;
+  min-width: 250px;
+  min-height: 100vh;
+  position: sticky;
+  top: 0;
+  align-self: flex-start;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.app-layout-content {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+}
+
+.app-layout .eco-sidebar-bottom {
+  margin-top: auto;
+}
+
+@media (max-width: 1100px) {
+  .app-layout .eco-sidebar {
+    width: 220px;
+    min-width: 220px;
+  }
+}
+
+@media (max-width: 700px) {
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .app-layout .eco-sidebar {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    height: auto;
+    position: relative;
+    padding: 17px;
+    border-right: none;
+    border-bottom: 1px solid #e8eee9;
+  }
+
+  .app-layout .eco-logo {
+    margin-bottom: 15px;
+  }
+
+  .app-layout .eco-sidebar-label,
+  .app-layout .eco-sidebar-bottom {
+    display: none;
+  }
+
+  .app-layout .eco-sidebar-nav {
+    flex-direction: row;
+    gap: 7px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+  }
+
+  .app-layout .eco-nav-link {
+    white-space: nowrap;
+    min-height: 40px;
+    font-size: 11px;
+  }
+}

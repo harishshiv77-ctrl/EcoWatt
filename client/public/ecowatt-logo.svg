@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220">
+  <defs>
+    <linearGradient id="green" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#16a34a"/>
+      <stop offset="1" stop-color="#a3e635"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fde047"/>
+      <stop offset="1" stop-color="#facc15"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(20 15)">
+    <circle cx="95" cy="90" r="72" fill="none" stroke="#16834c" stroke-width="9" stroke-linecap="round" stroke-dasharray="340 115"/>
+    <path d="M112 25C68 31 42 59 44 95c2 37 28 61 61 67-16-19-24-38-22-59 3-30 15-52 29-78z" fill="url(#green)"/>
+    <path d="M75 136c15-21 28-37 49-51" fill="none" stroke="#075c38" stroke-width="7" stroke-linecap="round"/>
+    <path d="M108 48h42l-27 42h26l-56 62 17-44H85z" fill="url(#gold)"/>
+  </g>
+  <text x="205" y="117" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="700" fill="#163b2b">Eco</text>
+  <text x="400" y="117" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="700" fill="#2f9e44">Watt</text>
+  <text x="210" y="157" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" letter-spacing="5" fill="#16834c">CLEAN ENERGY • BRIGHTER TOMORROW</text>
+</svg>

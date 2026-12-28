@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="energy-icon" viewBox="0 0 64 64">
+      <path d="M35 4 12 35h16l-4 25 28-36H36z" fill="#facc15"/>
+    </symbol>
+    <symbol id="home-icon" viewBox="0 0 64 64">
+      <path d="M7 31 32 10l25 21v25H7z" fill="#166534"/>
+      <path d="M26 56V39h12v17" fill="#dcfce7"/>
+      <path d="M39 35c-9 1-13 7-12 14 1 6 6 10 12 11-4-5-5-9-4-13 1-5 3-8 4-12z" fill="#65a30d"/>
+    </symbol>
+    <symbol id="solar-icon" viewBox="0 0 64 64">
+      <circle cx="45" cy="15" r="9" fill="#facc15"/>
+      <path d="M18 34h30l5 17H13z" fill="#16834c"/>
+      <path d="M23 34v17M33 34v17M43 34v17M16 42h35" stroke="#d9f99d" stroke-width="2"/>
+      <path d="M32 51v8M22 59h20" stroke="#166534" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="battery-icon" viewBox="0 0 64 64">
+      <rect x="14" y="10" width="36" height="48" rx="7" fill="none" stroke="#166534" stroke-width="5"/>
+      <rect x="25" y="5" width="14" height="6" rx="2" fill="#166534"/>
+      <path d="M35 20 24 37h9l-3 12 13-19h-9z" fill="#facc15"/>
+    </symbol>
+    <symbol id="leaf-icon" viewBox="0 0 64 64">
+      <path d="M53 8C25 11 10 26 11 45c1 10 8 16 18 17-5-8-6-16-3-23 4-10 13-19 27-31z" fill="#65a30d"/>
+      <path d="M17 54c10-13 20-22 33-29" fill="none" stroke="#166534" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="growth-icon" viewBox="0 0 64 64">
+      <rect x="8" y="40" width="9" height="16" rx="2" fill="#166534"/>
+      <rect x="21" y="32" width="9" height="24" rx="2" fill="#16834c"/>
+      <rect x="34" y="23" width="9" height="33" rx="2" fill="#22a05a"/>
+      <rect x="47" y="13" width="9" height="43" rx="2" fill="#65a30d"/>
+      <path d="M8 24 24 17l9 4L54 5" fill="none" stroke="#facc15" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="m46 5 8 0-2 8" fill="none" stroke="#facc15" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="eco-icon" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="26" fill="none" stroke="#16834c" stroke-width="4"/>
+      <use href="#leaf-icon" x="5" y="5" width="54" height="54"/>
+    </symbol>
+  </defs>
+</svg>

@@ -1,0 +1,714 @@
+
+/* =========================================
+   ECOWATT - CARBON FOOTPRINT
+========================================= */
+
+.carbon-page {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px;
+  color: #1f2937;
+  font-family: "Inter", sans-serif;
+  box-sizing: border-box;
+}
+
+.carbon-page * {
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+.carbon-header {
+  margin-bottom: 30px;
+}
+
+.carbon-eyebrow {
+  display: inline-block;
+  margin-bottom: 9px;
+  color: #15803d;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.carbon-header h1 {
+  margin: 0 0 10px;
+  color: #14532d;
+  font-family: "Poppins", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.carbon-header > p {
+  max-width: 720px;
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ERROR */
+
+.carbon-error {
+  margin-bottom: 22px;
+  padding: 14px 18px;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 14px;
+}
+
+/* SUMMARY */
+
+.carbon-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.carbon-summary-card {
+  min-width: 0;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #ffffff;
+  border: 1px solid #e5eee7;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(21, 128, 61, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.carbon-summary-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 22px rgba(21, 128, 61, 0.09);
+}
+
+.carbon-summary-icon {
+  width: 42px;
+  height: 42px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #dcfce7;
+  color: #15803d;
+  font-size: 21px;
+}
+
+.carbon-summary-card > span {
+  margin-bottom: 9px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.carbon-summary-card > strong {
+  color: #14532d;
+  font-family: "Poppins", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.carbon-summary-card > small {
+  margin-top: 7px;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+/* MAIN GRID */
+
+.carbon-main-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 22px;
+  margin-bottom: 28px;
+  align-items: stretch;
+}
+
+.carbon-calculator-card,
+.carbon-factor-card {
+  min-width: 0;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e5eee7;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(21, 128, 61, 0.05);
+}
+
+.carbon-calculator-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 15px;
+}
+
+.carbon-calculator-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #dcfce7;
+  font-size: 23px;
+}
+
+.carbon-calculator-heading .carbon-eyebrow {
+  margin-bottom: 4px;
+}
+
+.carbon-calculator-heading h2,
+.carbon-factor-card h2,
+.carbon-section-heading h2,
+.carbon-highest-content h2,
+.carbon-tips-heading h2 {
+  margin: 0;
+  color: #14532d;
+  font-family: "Poppins", sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.carbon-description {
+  margin: 0 0 24px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* CALCULATOR FORM */
+
+.carbon-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.carbon-form-group label {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.carbon-input-wrapper {
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid #dbe7de;
+  border-radius: 10px;
+  background: #ffffff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.carbon-input-wrapper:focus-within {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.1);
+}
+
+.carbon-input-wrapper input {
+  width: 100%;
+  min-width: 0;
+  height: 50px;
+  padding: 0 15px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #1f2937;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.carbon-input-wrapper input::placeholder {
+  color: #a1a1aa;
+}
+
+.carbon-input-wrapper > span {
+  flex-shrink: 0;
+  padding: 0 16px;
+  color: #15803d;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.carbon-form-group > small {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.carbon-calculate-button {
+  width: 100%;
+  min-height: 49px;
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #15803d;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.carbon-calculate-button:hover:not(:disabled) {
+  background: #166534;
+  transform: translateY(-2px);
+}
+
+.carbon-calculate-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.carbon-calculate-button span {
+  font-size: 18px;
+}
+
+/* CALCULATOR RESULT */
+
+.carbon-result {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #bbf7d0;
+  border-radius: 13px;
+  background: #f0fdf4;
+}
+
+.carbon-result-label {
+  color: #15803d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.carbon-result h3 {
+  margin: 9px 0;
+  color: #14532d;
+  font-family: "Poppins", sans-serif;
+  font-size: 32px;
+}
+
+.carbon-result > p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.carbon-result-impact {
+  margin-top: 14px;
+  padding-top: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid #d1fae5;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* IMPACT LABELS */
+
+.carbon-impact-text.low,
+.carbon-result-impact strong.low {
+  color: #15803d;
+}
+
+.carbon-impact-text.moderate,
+.carbon-result-impact strong.moderate {
+  color: #d97706;
+}
+
+.carbon-impact-text.high,
+.carbon-result-impact strong.high {
+  color: #dc2626;
+}
+
+/* EMISSION FACTOR */
+
+.carbon-factor-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(145deg, #f0fdf4, #ffffff);
+  border-color: #bbf7d0;
+}
+
+.carbon-factor-icon {
+  width: 58px;
+  height: 58px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  background: #dcfce7;
+  font-size: 29px;
+}
+
+.carbon-factor-card .carbon-eyebrow {
+  margin-bottom: 7px;
+}
+
+.carbon-factor-card h2 {
+  margin-bottom: 10px;
+}
+
+.carbon-factor-value {
+  color: #15803d;
+  font-family: "Poppins", sans-serif;
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.carbon-factor-card > p {
+  margin: 5px 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.carbon-factor-divider {
+  width: 65px;
+  height: 3px;
+  margin: 18px auto;
+  border-radius: 5px;
+  background: #86efac;
+}
+
+.carbon-factor-card .carbon-factor-description {
+  max-width: 330px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.carbon-factor-formula {
+  margin-top: 16px;
+  padding: 10px 14px;
+  border-radius: 9px;
+  background: #dcfce7;
+  color: #166534;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* IMPACT OVERVIEW */
+
+.carbon-impact-section {
+  margin-bottom: 25px;
+}
+
+.carbon-section-heading {
+  margin-bottom: 17px;
+}
+
+.carbon-section-heading .carbon-eyebrow {
+  margin-bottom: 6px;
+}
+
+.carbon-impact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.carbon-impact-card {
+  min-width: 0;
+  padding: 21px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #ffffff;
+  border: 1px solid #e5eee7;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(21, 128, 61, 0.04);
+}
+
+.carbon-impact-card-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  background: #dcfce7;
+  font-size: 20px;
+}
+
+.carbon-impact-card > span {
+  margin-bottom: 9px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.carbon-impact-card > strong {
+  color: #14532d;
+  font-family: "Poppins", sans-serif;
+  font-size: 21px;
+  overflow-wrap: anywhere;
+}
+
+.carbon-impact-card > small {
+  margin-top: 6px;
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+/* HIGHEST CONSUMER */
+
+.carbon-highest-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 25px;
+  margin-bottom: 26px;
+  border: 1px solid #fde68a;
+  border-radius: 16px;
+  background: #fffbeb;
+}
+
+.carbon-highest-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: #fef3c7;
+  font-size: 23px;
+}
+
+.carbon-highest-content .carbon-eyebrow {
+  margin-bottom: 6px;
+  color: #b45309;
+}
+
+.carbon-highest-content h2 {
+  margin-bottom: 9px;
+  color: #78350f;
+  font-size: 20px;
+}
+
+.carbon-highest-content > p {
+  margin: 0;
+  color: #78716c;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.carbon-highest-content > p strong {
+  color: #78350f;
+}
+
+.carbon-highest-usage {
+  margin-top: 12px;
+  color: #78716c;
+  font-size: 12px;
+}
+
+.carbon-highest-usage strong {
+  margin-left: 5px;
+  color: #92400e;
+}
+
+/* SAVING TIPS */
+
+.carbon-tips-section {
+  padding: 26px;
+  margin-bottom: 22px;
+  background: #ffffff;
+  border: 1px solid #e5eee7;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(21, 128, 61, 0.05);
+}
+
+.carbon-tips-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.carbon-tips-heading-icon {
+  width: 47px;
+  height: 47px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: #dcfce7;
+  font-size: 23px;
+}
+
+.carbon-tips-heading .carbon-eyebrow {
+  margin-bottom: 5px;
+}
+
+.carbon-tips-heading h2 {
+  margin-bottom: 7px;
+}
+
+.carbon-tips-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.carbon-tips-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.carbon-tip-item {
+  min-width: 0;
+  padding: 18px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  border: 1px solid #edf2ee;
+  border-radius: 13px;
+  background: #fafffb;
+}
+
+.carbon-tip-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  background: #dcfce7;
+  font-size: 20px;
+}
+
+.carbon-tip-item h3 {
+  margin: 1px 0 7px;
+  color: #14532d;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.carbon-tip-item p {
+  margin: 0;
+  color: #64748b;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* DISCLAIMER */
+
+.carbon-disclaimer {
+  margin: 0;
+  padding: 0 3px 15px;
+  color: #94a3b8;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+  .carbon-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .carbon-main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .carbon-page {
+    padding: 20px 15px;
+  }
+
+  .carbon-header h1 {
+    font-size: 26px;
+  }
+
+  .carbon-summary {
+    gap: 12px;
+  }
+
+  .carbon-summary-card {
+    padding: 16px;
+  }
+
+  .carbon-summary-card > strong {
+    font-size: 19px;
+  }
+
+  .carbon-calculator-card,
+  .carbon-factor-card {
+    padding: 21px 17px;
+  }
+
+  .carbon-calculator-heading h2,
+  .carbon-factor-card h2,
+  .carbon-section-heading h2 {
+    font-size: 18px;
+  }
+
+  .carbon-impact-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .carbon-impact-card {
+    padding: 17px;
+  }
+
+  .carbon-highest-card {
+    padding: 19px 15px;
+    gap: 12px;
+  }
+
+  .carbon-highest-content h2 {
+    font-size: 17px;
+  }
+
+  .carbon-tips-section {
+    padding: 20px 15px;
+  }
+
+  .carbon-tips-heading h2 {
+    font-size: 18px;
+  }
+
+  .carbon-tips-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .carbon-tip-item {
+    padding: 15px;
+  }
+
+  .carbon-input-wrapper > span {
+    padding: 0 11px;
+  }
+}
