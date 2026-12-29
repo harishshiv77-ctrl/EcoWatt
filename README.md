@@ -1,234 +1,152 @@
-\# 🌿 EcoWatt – Smart Energy Monitoring and Management System
+# 🌿 EcoWatt – Smart Energy Monitoring and Management System
 
+EcoWatt is a full-stack web application designed to help users understand their electricity consumption, estimate electricity bills, calculate carbon emissions, and discover ways to save energy.
 
+The application provides a centralized dashboard to manage appliances, track estimated energy usage, monitor electricity costs, and encourage energy-efficient habits.
 
-EcoWatt is a web-based energy monitoring and management application designed to help users understand electricity consumption, estimate electricity bills, monitor carbon emissions, and discover ways to save energy.
+**🌐 Live Application**
 
+- **Frontend:** https://eco-watt-ten.vercel.app/
+- **Backend API:** https://ecowatt-api-f7mq.onrender.com
+- **GitHub Repository:** https://github.com/harishshiv77-ctrl/EcoWatt
 
+**✨ Features**
 
-\## ✨ Features
+- User registration and login with JWT authentication.
+- Appliance management (Add, Edit, Delete, ON/OFF).
+- Monthly energy consumption estimation.
+- Electricity bill estimation based on tariff slabs.
+- Carbon footprint calculation.
+- Personalized energy-saving suggestions.
+- Dashboard with energy usage statistics and charts.
+- User-friendly interface with navigation across application pages.
 
+**🛠️ Technologies Used**
 
+**Frontend**
+- React
+- Vite
+- JavaScript
+- CSS
+- Recharts
+- React Router
 
-\- User registration and login
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
 
-\- Appliance management (Add, Edit, Delete, ON/OFF)
+**Deployment and Tools**
+- Git and GitHub – Version control and source code hosting.
+- Vercel – Frontend deployment.
+- Render – Backend deployment.
+- MongoDB – Database.
 
-\- Monthly energy consumption tracking
+**🚀 Live Deployment Architecture**
 
-\- Electricity bill estimation
+EcoWatt is deployed using separate frontend and backend services.
 
-\- Carbon footprint calculation
+- The React frontend is hosted on Vercel.
+- The Node.js and Express backend is hosted on Render.
+- MongoDB is used to store application data.
+- The frontend communicates with the backend through API requests.
 
-\- Personalized energy-saving suggestions
-
-\- Dashboard with energy usage statistics and charts
-
-
-
-\## 🛠️ Technologies Used
-
-
-
-\### Frontend
-
-\- React
-
-\- Vite
-
-\- JavaScript
-
-\- CSS
-
-\- Recharts
-
-\- React Router
-
-
-
-\### Backend
-
-\- Node.js
-
-\- Express.js
-
-\- MongoDB
-
-\- Mongoose
-
-\- JWT Authentication
-
-
-
-\## 📁 Project Structure
-
-
+**📁 Project Structure**
 
 ```text
-
 EcoWatt/
-
 ├── client/
-
 │   ├── public/
-
 │   └── src/
-
 │       ├── components/
-
 │       └── pages/
-
 ├── server/
-
 │   ├── config/
-
 │   ├── middleware/
-
 │   ├── models/
-
 │   └── routes/
-
 └── README.md
-
 ```
 
+**💻 Installation and Setup**
 
-
-\## 🚀 Installation and Setup
-
-
-
-\### 1. Clone the repository
-
-
+**1. Clone the repository**
 
 ```bash
-
 git clone https://github.com/harishshiv77-ctrl/EcoWatt.git
-
 cd EcoWatt
-
 ```
 
-
-
-\### 2. Install frontend dependencies
-
-
+**2. Install frontend dependencies**
 
 ```bash
-
 cd client
-
 npm install
-
 ```
 
-
-
-\### 3. Install backend dependencies
-
-
+**3. Install backend dependencies**
 
 Open another terminal from the project root:
 
-
-
 ```bash
-
 cd server
-
 npm install
-
 ```
 
-
-
-\### 4. Configure environment variables
-
-
+**4. Configure environment variables**
 
 Create a `.env` file inside the `server` folder:
 
-
-
 ```env
-
 PORT=5000
-
-MONGO\_URI=your\_mongodb\_connection\_string
-
-JWT\_SECRET=your\_secret\_key
-
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
 ```
 
+Replace the example values with your own configuration. Never upload your `.env` file or secret credentials to GitHub.
 
-
-Replace the example values with your own configuration. Never upload your `.env` file to GitHub.
-
-
-
-\### 5. Start the backend
-
-
+**5. Start the backend**
 
 From the server folder:
 
-
-
 ```bash
-
 npm start
-
 ```
 
+**6. Start the frontend**
 
-
-\### 6. Start the frontend
-
-
-
-From the client folder, in another terminal:
-
-
+From the client folder, open another terminal:
 
 ```bash
-
 npm run dev
-
 ```
-
-
 
 Open the local URL displayed by Vite in your browser.
 
+**📊 Project Notes**
 
+- Energy consumption is estimated using appliance power ratings and daily usage hours.
+- Electricity bills are estimated using configured tariff rates.
+- Carbon emissions are calculated using an illustrative emission factor.
+- Dashboard usage information is based on application data and is not collected from a live electricity meter.
+- Appliance ON/OFF status represents the application's recorded status, not physical control of electrical devices.
 
-\## 📊 Project Notes
+**🔮 Future Enhancements**
 
+- Live electricity consumption readings.
+- More accurate electricity bill prediction.
+- Smart meter integration.
+- Physical appliance control using compatible IoT devices.
+- Carbon emission updates based on actual electricity consumption.
 
+These enhancements may require additional hardware, sensors, smart meters, or compatible IoT devices.
 
-\- Energy consumption figures are calculated from registered appliance details.
+**👨‍💻 Author**
 
-\- Electricity tariff rates are illustrative and may need adjustment to match the applicable electricity provider.
+**Harish**
 
-\- Carbon emission calculations use an illustrative emission factor.
-
-\- Dashboard weekly usage data is illustrative, not live meter data.
-
-
-
-\## 👨‍💻 Author
-
-
-
-\*\*Harish\*\*
-
-
-
-\## 📄 License
-
-
+**📄 License**
 
 No license has been added to this project yet.
-
