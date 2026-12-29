@@ -6,8 +6,12 @@ The application provides a centralized dashboard to manage appliances, track est
 🌐 Live Application
 
 Frontend: https://eco-watt-ten.vercel.app/
+
 Backend API: https://ecowatt-api-f7mq.onrender.com
+
 GitHub Repository: https://github.com/harishshiv77-ctrl/EcoWatt
+
+
 ✨ Features
 
 User registration and login with JWT authentication.
