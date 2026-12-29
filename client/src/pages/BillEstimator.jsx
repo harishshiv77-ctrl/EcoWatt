@@ -1,3 +1,4 @@
+import API_URL from "../api";
 
 import { useEffect, useState } from "react";
 import "./BillEstimator.css";
@@ -22,7 +23,7 @@ function BillEstimator() {
         }
 
         const response = await fetch(
-          "http://localhost:5000/api/appliances",
+          API_URL + "/api/appliances",
           {
             method: "GET",
             headers: {

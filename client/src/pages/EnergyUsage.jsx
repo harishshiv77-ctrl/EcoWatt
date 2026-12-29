@@ -1,3 +1,4 @@
+import API_URL from "../api";
 
 import { useEffect, useState } from "react";
 import "./EnergyUsage.css";
@@ -23,7 +24,7 @@ function EnergyUsage() {
         }
 
         const response = await fetch(
-          "http://localhost:5000/api/appliances",
+          API_URL + "/api/appliances",
           {
             method: "GET",
             headers: {

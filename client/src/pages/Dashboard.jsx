@@ -1,3 +1,4 @@
+import API_URL from "../api";
 
 import { Link, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
@@ -46,7 +47,7 @@ function Dashboard() {
         }
 
         const response = await fetch(
-          "http://localhost:5000/api/appliances",
+          API_URL + "/api/appliances",
           {
             method: "GET",
             headers: {

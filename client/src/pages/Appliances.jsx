@@ -1,3 +1,4 @@
+import API_URL from "../api";
 
 import { useEffect, useState } from "react";
 import "./Appliances.css";
@@ -37,7 +38,7 @@ function Appliances() {
       }
 
       const response = await fetch(
-        "http://localhost:5000/api/appliances",
+        API_URL + "/api/appliances",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -126,8 +127,8 @@ function Appliances() {
 
       const response = await fetch(
         isEditing
-          ? `http://localhost:5000/api/appliances/${editingId}`
-          : "http://localhost:5000/api/appliances",
+          ? API_URL + `/api/appliances/${editingId}`
+          : API_URL + "/api/appliances",
         {
           method: isEditing ? "PUT" : "POST",
           headers: {
@@ -209,7 +210,7 @@ function Appliances() {
         appliance.status === "ON" ? "OFF" : "ON";
 
       const response = await fetch(
-        `http://localhost:5000/api/appliances/${appliance._id}`,
+        API_URL + `/api/appliances/${appliance._id}`,
         {
           method: "PUT",
           headers: {
@@ -255,7 +256,7 @@ function Appliances() {
       }
 
       const response = await fetch(
-        `http://localhost:5000/api/appliances/${id}`,
+        API_URL + `/api/appliances/${id}`,
         {
           method: "DELETE",
           headers: {
