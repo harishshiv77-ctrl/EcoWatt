@@ -1,4 +1,3 @@
-import API_URL from "../api";
 
 import { Link, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
@@ -47,7 +46,7 @@ function Dashboard() {
         }
 
         const response = await fetch(
-          API_URL + "/api/appliances",
+          "http://localhost:5000/api/appliances",
           {
             method: "GET",
             headers: {
@@ -76,6 +75,18 @@ function Dashboard() {
 
   const userName = user?.name || "User";
   const userInitial = userName.charAt(0).toUpperCase();
+
+  // Dynamic greeting based on the user's local time
+  const currentHour = new Date().getHours();
+
+  const greeting =
+    currentHour >= 5 && currentHour < 12
+      ? "Good Morning"
+      : currentHour >= 12 && currentHour < 17
+      ? "Good Afternoon"
+      : currentHour >= 17 && currentHour < 21
+      ? "Good Evening"
+      : "Good Night";
 
   const calculateMonthlyEnergy = (appliance) => {
     const power = Number(appliance.power) || 0;
@@ -210,7 +221,7 @@ function Dashboard() {
           <div>
             <p className="eco-overline">YOUR ENERGY OVERVIEW</p>
 
-            <h1>Good Evening, {userName}! 👋</h1>
+            <h1>{greeting}, {userName}! 👋</h1>
 
             <p className="eco-header-subtitle">
               Here's what's happening with your household energy.
